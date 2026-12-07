@@ -7,7 +7,7 @@
        style="width:120px; height:120px; border-radius:50%; object-fit:cover;"/>
 </div>
 
-###
+<hr>
 
 <h2 align="left">About Me</h2>
 
@@ -15,7 +15,7 @@
   I am Edward Jasteen H. de Gala, a Bachelor of Science in Information Technology (BSIT) student at New Era University with a strong interest in coding and database management. I am inquisitive and eager to learn, with a passion for personal growth and continuous self-improvement. I approach problems with an analytical and detail-oriented mindset, allowing me to develop thoughtful and well-structured solutions. I am motivated by challenges and new experiences, and I value collaboration as an opportunity to learn from others. Adaptable in dynamic environments, I remain persistent and dedicated to completing tasks while continuously refining my skills and expanding my knowledge in the field of technology.
 </p>
 
-###
+<hr>
 
 <h2 align="left">Education</h2>
 
@@ -30,7 +30,7 @@
   2024 - Present
 </p>
 
-###
+<hr>
 
 <h2 align="left">Certifications</h2>
 
@@ -64,7 +64,7 @@
   </a>
 </p>
 
-###
+<hr>
 
 <h2 align="left">Skill Sets</h2>
 
@@ -74,7 +74,7 @@
   <strong>Tools:</strong> Node.js, HTML, CSS
 </p>
 
-###
+<hr>
 
 <h2 align="left">Projects</h2>
 
@@ -91,7 +91,7 @@
   <a href="https://edwardjasteenhdegala.github.io/edward-pks-blog/" target="_blank">Live Site</a>
 </p>
 
-###
+<hr>
 
 <h2 align="left">Tech Stack</h2>
 
@@ -111,7 +111,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" height="40" alt="Python" />
 </div>
 
-###
+<hr>
 
 <h2 align="left">Contact</h2>
 
@@ -120,7 +120,7 @@
   🔗 LinkedIn: <a href="https://linkedin.com/in/edward-jasteen-de-gala-47b5ba40a" target="_blank">My LinkedIn Profile</a>
 </p>
 
-###
+<hr>
 
 <div align="left">
   <a href="mailto:jasteen.de.gala@gmail.com" target="_blank">
@@ -128,8 +128,8 @@
   </a>
   <img width="12" />
   <a href="https://linkedin.com/in/edward-jasteen-de-gala-47b5ba40a" target="_blank">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/01/LinkedIn_Logo.svg" height="40" alt="LinkedIn" />
-</a>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/01/LinkedIn_Logo.svg" height="40" alt="LinkedIn" />
+  </a>
   <img width="12" />
   <a href="https://discord.com" target="_blank">
     <img src="https://cdn.simpleicons.org/discord/5865F2" height="40" alt="Discord" />
