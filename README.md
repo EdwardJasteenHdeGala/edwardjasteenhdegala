@@ -79,6 +79,12 @@
 <h2 align="left">Projects</h2>
 
 <p align="left">
+  <strong>NEUsFeed</strong><br>
+  Web portal project hosted on Firebase.<br>
+  <a href="https://neusfeed-portal.web.app/" target="_blank">Live Portal</a>
+</p>
+
+<p align="left">
   <strong>Personal Knowledge System (PKS) &amp; Cybersecurity Blog</strong><br>
   Structured cybersecurity knowledge base covering fundamentals, security frameworks, web application security, cryptography, cloud/virtualization, lab tooling (Burp Suite, DVWA), and career paths.<br>
   <a href="https://github.com/EdwardJasteenHdeGala/edward-pks-blog" target="_blank">GitHub Repository</a> |
